@@ -14,7 +14,7 @@ export default function LoginPage() {
       <div className="bg-white/20 backdrop-blur-xl shadow-2xl rounded-3xl p-8 w-full max-w-md border border-white/30">
         
         <h1 className="text-4xl font-bold text-center text-white drop-shadow">
-          Welcome 👋
+          Welcome!!!
         </h1>
         <p className="text-center text-white/80 mt-2">
           Login or create an account to continue
